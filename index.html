@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Blog</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* petits ajustements pour conserver l'apparence du logo */
+        .logo {
+            width:44px;height:44px;border-radius:10px;
+            display:inline-flex;align-items:center;justify-content:center;color:white;font-weight:700;
+            background:linear-gradient(135deg,#0f62fe,#7c3aed);
+        }
+        .post-image{height:180px;display:flex;align-items:flex-end;padding:16px;color:#061124;border-top-left-radius:.375rem;border-top-right-radius:.375rem}
+    </style>
+</head>
+<body>
+    <header class="bg-white border-bottom">
+        <nav class="navbar navbar-expand-lg navbar-light bg-transparent">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                    <div class="logo">B</div>
+                    <div>
+                        <div class="fw-bold">Mon Blog</div>
+                        <div class="small text-muted">Réflexions, tutoriels et projets</div>
+                    </div>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link text-muted" href="#">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link text-muted" href="#">À propos</a></li>
+                        <li class="nav-item"><a class="nav-link text-muted" href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="bg-light">
+            <div class="container py-4 text-center">
+                <h1 class="mb-1">Des idées, des guides et des retours d'expérience</h1>
+                <p class="lead text-muted mb-0">Bienvenue sur mon espace de partage. Voici les derniers articles publiés.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container my-4">
+        <div class="row gx-4">
+            <div class="col-lg-8">
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <article class="card h-100">
+                            <div class="post-image" style="background-image:linear-gradient(120deg,#fffaf0,#fef3e6);">
+                                <div class="fw-bold">Design & UX</div>
+                            </div>
+                            <div class="card-body">
+                                <div class="text-muted small">12 déc. 2025 • 6 min de lecture</div>
+                                <h5 class="card-title mt-2">Comment concevoir des interfaces accessibles</h5>
+                                <p class="card-text text-muted">Des bonnes pratiques simples pour rendre vos interfaces utilisables par tous, avec exemples et checklist.</p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6">
+                        <article class="card h-100">
+                            <div class="post-image" style="background-image:linear-gradient(120deg,#eef2ff,#f7f8ff);">
+                                <div class="fw-bold">Web Dev</div>
+                            </div>
+                            <div class="card-body">
+                                <div class="text-muted small">5 déc. 2025 • 8 min de lecture</div>
+                                <h5 class="card-title mt-2">Créer un site statique performant</h5>
+                                <p class="card-text text-muted">Optimisation, bonnes pratiques de build et astuces pour des pages rapides et SEO-friendly.</p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6">
+                        <article class="card h-100">
+                            <div class="post-image" style="background-image:linear-gradient(120deg,#f0fff4,#effff9);">
+                                <div class="fw-bold">Productivité</div>
+                            </div>
+                            <div class="card-body">
+                                <div class="text-muted small">1 déc. 2025 • 4 min de lecture</div>
+                                <h5 class="card-title mt-2">Routines pour coder efficacement</h5>
+                                <p class="card-text text-muted">Des habitudes quotidiennes qui améliorent concentration et qualité du travail.</p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6">
+                        <article class="card h-100">
+                            <div class="post-image" style="background-image:linear-gradient(120deg,#fff0f6,#fff7fb);">
+                                <div class="fw-bold">Outils</div>
+                            </div>
+                            <div class="card-body">
+                                <div class="text-muted small">20 nov. 2025 • 5 min de lecture</div>
+                                <h5 class="card-title mt-2">Mes extensions VS Code préférées</h5>
+                                <p class="card-text text-muted">Une sélection d'extensions pour gagner du temps et améliorer le flux de travail.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="col-lg-4">
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <label for="q" class="form-label fw-bold">Rechercher</label>
+                        <input id="q" type="search" class="form-control" placeholder="Recherche d'articles...">
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <h5>À propos</h5>
+                        <p class="text-muted mb-0">Salut — je partage ici des articles sur le développement web, le design et la productivité.</p>
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <h6>Tags populaires</h6>
+                        <div class="d-flex flex-wrap gap-2">
+                            <a href="#" class="badge bg-light text-primary">#web</a>
+                            <a href="#" class="badge bg-light text-primary">#design</a>
+                            <a href="#" class="badge bg-light text-primary">#productivité</a>
+                            <a href="#" class="badge bg-light text-primary">#outils</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-body">
+                        <h6>Articles récents</h6>
+                        <ul class="list-unstyled mb-0 small text-muted">
+                            <li><a href="#">Créer un site statique performant</a></li>
+                            <li><a href="#">Routines pour coder efficacement</a></li>
+                            <li><a href="#">Mes extensions VS Code préférées</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="bg-white border-top">
+        <div class="container text-center py-4 text-muted">© 2025 Mon Blog — Fait avec ❤️. Ouvrez ce fichier localement pour voir la page complète.</div>
+    </footer>
+
+    <!-- Bootstrap bundle (JS) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
